@@ -35,16 +35,9 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <div className="flex items-center space-x-2">
-              <img 
-                src="/logo.svg" 
-                alt="Google Developer Group" 
-                className="h-8 w-auto md:h-10 lg:h-12"
-                style={{ maxWidth: '300px' }}
-              />
-              {/* Additional text only on larger screens where the logo text might not be clearly visible */}
-              <div className="hidden xl:block ml-3 border-l border-slate-600 pl-3">
-
-              </div>
+              <span className="text-lg md:text-xl font-semibold text-slate-100 tracking-wide">
+                Study Jam 2025
+              </span>
             </div>
           </Link>
 

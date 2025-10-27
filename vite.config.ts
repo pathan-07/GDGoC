@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api/leaderboard': {
-        target: 'https://script.google.com/macros/s/AKfycbzaCGSo7_ijXKib_wfO6EmHbEtxDMXQeS5Mzk7M1_JHBWhZY5c-yFEBoeP0QOMEBWlY/exec',
+        target: 'https://script.google.com/macros/s/AKfycbw-V-UQE-5YdTwYGPc2mNb-XivYFKHhDbNoAOzLYxxnasbgJMK2bXhi2zBBIDxAOKM7/exec',
         changeOrigin: true,
         rewrite: () => '',
       }

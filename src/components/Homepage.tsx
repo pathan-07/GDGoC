@@ -169,11 +169,6 @@ const Homepage = () => {
       <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* Hero Section */}
         <div className="text-center mb-16">
-          {/* GDG UVPCE */}
-          <h1 className="text-2xl md:text-3xl font-semibold text-cyan-400 mb-4 tracking-wide">
-            GDG UVPCE
-          </h1>
-          
           {/* STUDY JAM 2025 */}
           <h2 className="text-6xl md:text-8xl lg:text-9xl font-bold text-slate-100 mb-8 leading-tight">
             STUDY JAM
